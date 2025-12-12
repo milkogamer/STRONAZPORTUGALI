@@ -1,0 +1,12 @@
+[
+  {
+    "id": 1,
+    "name": "Black Friday",
+    "class": "black friday"
+  },
+  {
+    "id": 2,
+    "name": "Shopingmania",
+    "class": "shopingmania"
+  }
+]

@@ -1,0 +1,21 @@
+[
+    {
+        "value": "name-asc",
+        "name": "By name A-Z"
+    },
+    {
+        "value": "name-desc",
+        "name": "By name Z-A"
+    },
+    {
+        "value": "price-asc",
+        "name": "By price ASC"
+    },
+    {
+        "value": "name-desc",
+        "name": "By name DESC"
+    }
+
+
+
+]

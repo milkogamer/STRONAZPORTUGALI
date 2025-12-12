@@ -1,0 +1,106 @@
+[
+    {
+        "id": 1,
+        "name": "SAMSUNG Galaxy Z Fold7 16GB/1TB Jetblack",
+        "image": "https://gigatron.rs/_next/image?url=https%3A%2F%2Fgigatron-stg.9pixels.dev%2Fmedia%2Fcatalog%2Fproduct%2Fcache%2Fd62e1a0582bf7257bddc609f302ce89c%2F8%2F8%2F880609742401701.jpg&w=1080&q=75",
+        "categoryID": 1,
+        "brandID": 2,
+        "discountID": 1,
+        "price": {
+            "oldPrice": 2800,
+            "currentPrice": 2500
+        },
+        "freeShipping": true,
+        "specification": [
+            {
+                "name": "RAM",
+                "value": "16GB"
+            },
+            {
+                "name": "Processor",
+                "value": "Octa-core (2x4.32 GHz Oryon V2 Phoenix L + 6x3.53 GHz Oryon V2 Phoenix M)"
+            },
+            {
+                "name": "Refresh rate",
+                "value": "120 Hz"
+            }
+        ]
+    },
+    {
+        "id": 2,
+        "name": "ASUS ROG Strix 16 G635LW-RW007W",
+        "image": "https://gigatron.rs/_next/image?url=https%3A%2F%2Fgigatron-stg.9pixels.dev%2Fmedia%2Fcatalog%2Fproduct%2Fcache%2Fd62e1a0582bf7257bddc609f302ce89c%2F0%2F2%2F02_scar_new_16_l.1_1_1.jpg&w=1080&q=75",
+        "categoryID": 2,
+        "brandID": 1,
+        "discountID": null,
+        "price": {
+            "oldPrice": null,
+            "currentPrice": 5500
+        },
+        "freeShipping": false,
+        "specification": [
+            {
+                "name": "RAM",
+                "value": "64 GB"
+            },
+            {
+                "name": "Graphic card",
+                "value": "nVidia GeForce RTX 5080"
+            },
+            {
+                "name": "Processor",
+                "value": "Intel Core Ultra 9 275HX Tetracosa Core"
+            }
+        ]
+    },
+    {
+        "id": 3,
+        "name": "APPLE iPhone 16 Plus 8/128GB Black",
+        "image": "https://gigatron.rs/_next/image?url=https%3A%2F%2Fgigatron-stg.9pixels.dev%2Fmedia%2Fcatalog%2Fproduct%2Fcache%2Fd62e1a0582bf7257bddc609f302ce89c%2Fi%2Fm%2Fimage66e295550a23d.jpg&w=1080&q=75",
+        "categoryID": 1,
+        "brandID": 4,
+        "discountID": 2,
+        "price": {
+            "oldPrice": 1300,
+            "currentPrice": 1150
+        },
+        "freeShipping": true,
+        "specification": [
+            {
+                "name": "RAM",
+                "value": "8GB"
+            },
+            {
+                "name": "Processor",
+                "value": "6-core CPU"
+            },
+            {
+                "name": "Refresh rate",
+                "value": "120 Hz"
+            }
+        ]
+    },
+    {
+        "id": 4,
+        "name": "LG 65QNED85T3C QNED85 4K Ultra HD",
+        "image": "https://gigatron.rs/_next/image?url=https%3A%2F%2Fgigatron-stg.9pixels.dev%2Fmedia%2Fcatalog%2Fproduct%2Fcache%2Fd62e1a0582bf7257bddc609f302ce89c%2Fl%2Fa%2Flarge06_1.jpg&w=1080&q=75",
+        "categoryID": 3,
+        "brandID": 3,
+        "discountID": 2,
+        "price": {
+            "oldPrice": 850,
+            "currentPrice": 750
+        },
+        "freeShipping": true,
+        "specification": [
+            {
+                "name": "Resolution",
+                "value": "4K Ultra HD 3840 x 2160p"
+            },
+            {
+                "name": "Screen",
+                "value": "65\""
+            }
+        ]
+    }
+]
